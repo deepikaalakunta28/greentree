@@ -1,0 +1,400 @@
+@media (max-width: 768px) {
+
+    /* HEADER GRID LAYOUT */
+    header {
+        display: grid;
+        grid-template-columns: auto auto;   /* logo | nav */
+        grid-template-rows: auto auto;       /* donate button in 2nd row */
+        width: 100%;
+        padding: 20px 20px;
+        align-items: start;
+        column-gap: 20px;
+    }
+
+    /* LOGO LEFT */
+    .header-left {
+        grid-column: 1 / 2;
+    }
+
+    .logo {
+        font-size: 18px;
+        font-weight: bold;
+        line-height: 1.2;
+        color: #354463;
+        margin: 0;
+    }
+
+    /* NAVIGATION – RIGHT SIDE */
+    .navbar {
+        grid-column: 2 / 3;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 6px;
+        padding-top: 4px;
+    }
+
+    .navbar a {
+        font-size: 14px;
+        color: #354463;
+        text-decoration: none;
+        position: relative;
+        right: -60px;
+    }
+
+    /* DONATE BUTTON – FULL WIDTH BELOW BOTH COLUMNS */
+    .donate-btn {
+    display: block;
+    margin: 20px auto;
+    background: #C1F7D5;
+    color: #354463;
+    padding: 14px 60px; /* Balanced padding */
+    border-radius: 40px;
+    font-weight: bold;
+    font-size: 18px;
+    border: none;
+    text-align: center;
+    left: -140px;
+    }
+
+
+.first {
+    background-image: url("./Assets/home_first.png");
+    background-size: cover;        /* shows full image without zoom */
+    background-position: center top;
+    background-repeat: no-repeat;
+
+    width: 100%;
+    height: 650px;             /* perfect height for mobile */
+    position: relative;
+    padding: 170px 0;
+}
+
+
+    /* STOP CLIMATE CHANGE text (white handwritten text) */
+.climate {
+    background-image: url(./Assets/stopclimatechange.png);
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    width: 220px;
+    height: auto;
+    z-index: 5;
+
+         /* dark bluish background */
+    padding: 20px;            /* space around text */
+    border-radius: 5px;       /* slightly rounded corners */
+}
+
+
+
+
+    /* WHITE BOX */
+    .box {
+        width: 85%;
+        background: white;
+        padding: 25px 20px;
+        position: absolute;
+        left: 50%;
+        top: 43%;    /* moves UP to correct XD position */
+        transform: translateX(-50%);
+        border-radius: 3px;
+        text-align: center;
+    }
+
+    /* TOP TAB — THE ISSUE */
+    .box1 {
+        position: absolute;
+        top: -18px; /* VERY important: attach directly to box */
+        left: 50%;
+        transform: translateX(-50%);
+        background: #354463;
+        color: white;
+        padding: 6px 30px;
+        font-size: 12px;
+        font-weight: bold;
+        border-radius: 2px;
+    }
+
+    /* BOTTOM TAB — TAKE ACTION */
+    .box2 {
+        position: absolute;
+        bottom: -168px; /* attaches to the bottom of the white box */
+        left: 50%;
+        transform: translateX(-50%);
+        background: #354463;
+        color: white;
+        padding: 6px 30px;
+        font-size: 12px;
+        font-weight: bold;
+        border-radius: 2px;
+    }
+
+    .box h2, .box p {
+        color: #354463;
+    }
+
+
+    /* ---------------- FOOTER ---------------- */
+    .foot {
+    background: #C1F7D5;       /* light green background */
+    padding: 40px 30px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);  /* 2 columns */
+    gap: 40px 40px;            /* row gap, column gap */
+    width: 100%;
+}
+
+.foot-box {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.title {
+    font-size: 18px;
+    font-weight: bold;
+    color: #354463;
+    margin: 0;
+}
+
+.desc {
+    font-size: 14px;
+    color: #354463;
+    line-height: 1.5;
+    opacity: 0.9;
+}
+
+
+
+    /* ---------------- WHAT WE DO ---------------- */
+    .next-section {
+        padding: 40px 20px;
+    }
+
+    .whatwedo {
+        left: 0;
+        top: 0;
+        margin-bottom: 20px;
+    }
+
+    .text {
+        width: 100%;
+        font-size: 22px;
+        left: 0;
+        top: 0;
+    }
+
+    .cards {
+        flex-direction: column;
+        gap: 40px;
+        align-items: center;
+    }
+
+    .box4, .box5, .box6 {
+        width: 100%;
+        max-width: 350px;
+        height: auto;
+        padding: 20px;
+        top: -140px;
+    }
+
+    .box4img, .box5img, .box6img {
+        width: 100%;
+        height: 200px;
+        margin: 0;
+    }
+
+
+    /* ---------------- SECOND (DID YOU KNOW) ---------------- */
+
+    .second {
+    background-image: url("./Assets/Did_you_know_background.png");
+    background-size: cover;
+    background-position: left top;
+    background-repeat: no-repeat;
+    width: 100%;
+    min-height: 1200px;
+    padding: 40px 20px;
+    position: relative;
+}
+    .climatechange {
+        left: 50%;
+        transform: translateX(-50%);
+        top: 60px;
+        width: 250px;
+        height: 150px;
+    }
+
+    
+
+    .box-row {
+        margin: 0;
+        margin-top: 400px;
+        padding: 20px;
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+    }
+    .takeaction-btn {
+    display: block;
+    margin: 20px auto;
+    background: #C1F7D5;
+    padding: 12px 50px;
+    border-radius: 30px;
+    color: #354463;
+    font-weight: bold;
+    border: none;
+    top: 430px;
+}
+
+    .box7, .box8, .box9, .box10 {
+        width: 100%;
+    }
+
+
+    /* ---------------- STORIES SECTION ---------------- */
+    .box11 {
+        padding: 20px;
+        height: 530px;
+    }
+
+    .lady-baby img {
+        width: 100%;
+        left: 0;
+        top: 0;
+        margin-bottom: 20px;
+        margin-top: 80px;
+    }
+
+    .stories {
+        bottom: 790px;
+        margin-left: 32px;
+        display: inline-block;
+        margin-top: 10px;
+        position: relative;
+    }
+
+    .box12 {
+        width: 100%;
+        left: 400px;
+        top: 0;
+        position: relative;
+        font-size: 18px;
+        height: auto;
+        margin-top: 10px;
+    }
+
+    .box12-btn {
+        margin: 20px 0 0 0;
+        padding: 10px 30px;
+        top: 30px;
+        left: 120px;
+    }
+
+
+    /* ---------------- LATEST + EVENTS ---------------- */
+    .action-section {
+        display: flex;
+        flex-direction: column;
+        padding: 20px;
+        gap: 30px;
+    }
+
+    .left-column img,
+    .right-column img {
+        width: 100%;
+        left: 0;
+        top: 120px;
+    }
+
+    .headline {
+        font-size: 28px;
+        top: -320px;
+        left: 0;
+    }
+
+    .event-box,
+    .latest-box {
+        width: 100%;
+        left: 0;
+        top: 0;
+        padding: 20px;
+    }
+
+
+    /* ---------------- SUBSCRIBE ---------------- */
+    .green {
+        padding: 20px;
+        text-align: center;
+        height: 250px;
+    }
+
+    .green h2 {
+        left: 0;
+        font-size: 20px;
+    }
+
+    .email {
+        position: relative;
+        width: 100%;
+        left: 0;
+        margin: 5px 0;
+        top:30px;
+    }
+
+    .readbox {
+        left: 0;
+        margin: 0 auto;
+        top: 35px;
+    }
+
+
+    /* ---------------- WHITE FOOTER ---------------- */
+    /* WHITE FOOTER SECTION */
+.white {
+    background: white;
+    padding: 40px 25px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;   /* two columns */
+    column-gap: 40px;
+    row-gap: 30px;
+    color: #354463;
+    font-family: Helvetica, sans-serif;
+}
+
+/* Headings */
+.white-box h2,
+.white-box h3 {
+    margin: 0 0 10px;
+    font-weight: bold;
+}
+
+/* Small headings */
+.white-box h3 {
+    font-size: 14px;
+    letter-spacing: 0.5px;
+}
+
+/* UL lists */
+.white-box ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.white-box ul li {
+    font-size: 14px;
+    line-height: 22px;
+    margin-bottom: 2px;
+    color: #354463;
+}
+
+/* STOP CLIMATE CHANGE IMAGE centered below both columns */
+.white img {
+    grid-column: 1 / 3;   /* spans both columns */
+    width: 150px;
+    display: block;
+    margin: 50px auto 0;
+}
+}

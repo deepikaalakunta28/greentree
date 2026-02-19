@@ -1,0 +1,540 @@
+body {
+    margin: 0;
+    font-family: Helvetica, sans-serif;
+}
+html, body {
+    width: 100%;
+    overflow-x: hidden;
+}
+
+.first {
+    background-image: url(./Assets/annie-spratt.png);
+    width: 100%;
+    height: 1200px;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.logo {
+    text-align: center;
+    font-size: 26px;
+    color: #354463;
+}
+
+.hope {
+    position: relative;
+    left: 1200px;
+    top: 80px;
+    font-family: 'Flood Std', cursive;
+    font-size: 55px;
+    font-weight: bold;
+    color: white;
+    line-height: 65px;
+    white-space: pre-line;
+    width: 300px;
+}
+
+.donation-box {
+    width: 520px;
+    background: #354463;
+    padding: 40px;
+    border-radius: 4px;
+    position: absolute;
+    left: 180px;
+    top: 120px;
+    color: white;
+}
+
+.donation-box h2,
+.donation-box h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+label {
+    font-size: 11px;
+    letter-spacing: 1px;
+    opacity: 2;
+    color: white;
+}
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    font-size: 14px;
+    background: transparent;
+    border: none;
+    border-bottom: 2px solid #A9DCC1;
+    color: #A9DCC1;
+    margin-bottom: 18px;
+    outline: none;
+}
+
+.form-row {
+    display: flex;
+    gap: 15px;
+}
+
+.field {
+    flex: 1;
+    color: white;
+}
+
+.note {
+    font-size: 14px;
+    margin: 15px 0;
+}
+
+.go-back {
+    display: inline-block;
+    font-size: 14px;
+    color: #A9DCC1;
+    margin-bottom: 25px;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.donate-btn {
+    width: 100%;
+    padding: 15px;
+    font-size: 18px;
+    font-weight: bold;
+    border-radius: 25px;
+    background: #C1F7D5;
+    color: #354463;
+    border: none;
+    cursor: pointer;
+}
+
+.white {
+  display: flex;
+  justify-content: center;
+  gap: 100px;
+  padding: 60px 40px;
+  background: white;
+  font-family: Helvetica, sans-serif;
+  color: #354463;
+}
+
+white h2{
+  color: #354463;
+  font-family: Helvetica, sans-serif;
+  font-size: 28px;
+  text-align: left;
+  margin: 0;
+  position: relative;
+  left: -60px;
+  top: 19px;
+}
+
+.white img {
+    width: 150px;     
+    height: auto;
+    display: block;
+    position: relative;
+    right: -1000px;
+    top:10px;
+}
+
+.white-box {
+  width: 200px;
+}
+
+.white-box h3 {
+  font-size: 14px;
+  margin-bottom: 10px;
+  font-weight: bold;
+  border-bottom: 2px solid #354463;
+  padding-bottom: 5px;
+  width: 80%;
+}
+
+.white-box ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.white-box ul li {
+  font-size: 14px;
+  line-height: 22px;
+}
+@media (min-width: 769px) and (max-width: 1024px) {
+    html, body {
+    width: 100%;
+    overflow-x: hidden;
+}
+.hope {
+    position: relative;
+    left: 290px;
+    top: 30px;
+    font-family: 'Flood Std', cursive;
+    font-size: 34px;
+    font-weight: bold;
+    color: white;
+    line-height: 25px;
+    white-space: pre-line;
+    width: 380px;
+}
+
+.donation-box {
+    width: 480px;
+    background: #354463;
+    padding: 40px;
+    border-radius: 4px;
+    position: absolute;
+    left: 180px;
+    top: 120px;
+    color: white;
+    height: 800px;
+}
+   .donate-section {
+    background-image: url('./Assets/donation-bg.png');
+    background-size: cover;
+    background-position: center;
+    padding: 40px 0 180px 0;
+    font-family: Helvetica, sans-serif;
+    height: 800px;
+}
+
+.donate-title {
+    text-align: center;
+    font-weight: bold;
+    color: #354463;
+    font-size: 18px;
+    margin-bottom: 40px;
+}
+
+.donate-container {
+    width: 480px;
+    background: #354463;
+    margin: 0 auto;
+    padding: 40px 40px 50px 40px;
+    border-radius: 4px;
+    color: white;
+}
+
+.donate-heading {
+    font-size: 20px;
+    margin-bottom: 25px;
+    font-weight: bold;
+}
+
+.form-row {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.field {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.field.full {
+    flex: 100%;
+}
+
+label {
+    font-size: 12px;
+    letter-spacing: 1px;
+    margin-bottom: 6px;
+    color: #C1F7D5;
+}
+
+.hidden {
+    visibility: hidden;
+}
+
+input, select {
+    background: transparent;
+    border: none;
+    border-bottom: 2px solid #C1F7D5;
+    padding: 6px 0;
+    outline: none;
+    color: white;
+    font-size: 14px;
+}
+
+select {
+    color: white;
+    appearance: none;
+    cursor: pointer;
+}
+
+.donate-note {
+    font-size: 16px;
+    margin-top: 20px;
+    line-height: 22px;
+    font-weight: bold;
+}
+
+.donate-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 30px;
+}
+
+.go-back {
+    color: #C1F7D5;
+    text-decoration: underline;
+    font-size: 14px;
+}
+
+.pay-btn {
+    background: #C1F7D5;
+    padding: 12px 35px;
+    border: none;
+    border-radius: 25px;
+    font-size: 16px;
+    font-weight: bold;
+    color: #354463;
+    cursor: pointer;
+}
+.white {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); 
+  gap: -20px 10px; /* row gap, column gap */
+
+  padding: 60px 80px;
+  background: white;
+  font-family: Helvetica, sans-serif;
+  color: #354463;
+  align-items: flex-start;
+}
+
+
+
+.white h2 {
+  font-size: 26px;
+  line-height: 1.3;
+  font-weight: bold;
+  margin: 0;
+}
+
+.white-box {
+  width: 200px;
+  height: 100px;
+}
+
+.white-box h3 {
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+  margin-bottom: 10px;
+  color: #354463;
+}
+
+.white-box ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.white-box ul li {
+  font-size: 14px;
+  line-height: 22px;
+  text-decoration: none;
+  color: #354463;
+}
+
+.white img {
+  width: 150px;
+  height: auto;
+  display: block;
+  top: 30px;
+  left: 0px;
+}
+}
+
+@media (min-width: 366px) and (max-width: 667px) {
+    html, body {
+    width: 100%;
+    overflow-x: hidden;
+}
+.hope {
+    position: relative;
+    left: 290px;
+    top: 30px;
+    font-family: 'Flood Std', cursive;
+    font-size: 34px;
+    font-weight: bold;
+    color: white;
+    line-height: 25px;
+    white-space: pre-line;
+    width: 380px;
+}
+.donation-box {
+    width: 580px;
+    background: #354463;
+    padding: 40px;
+    border-radius: 4px;
+    position: absolute;
+    left: 180px;
+    top: 120px;
+    color: white;
+    height: 900px;
+}
+   .donate-section {
+    background-image: url('./Assets/donation-bg.png');
+    background-size: cover;
+    background-position: center;
+    padding: 40px 0 180px 0;
+    font-family: Helvetica, sans-serif;
+}
+
+.donate-title {
+    text-align: center;
+    font-weight: bold;
+    color: #354463;
+    font-size: 18px;
+    margin-bottom: 40px;
+}
+
+.donate-container {
+    width: 480px;
+    background: #354463;
+    margin: 0 auto;
+    padding: 40px 40px 50px 40px;
+    border-radius: 4px;
+    color: white;
+}
+
+.donate-heading {
+    font-size: 20px;
+    margin-bottom: 25px;
+    font-weight: bold;
+}
+
+.form-row {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.field {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.field.full {
+    flex: 100%;
+}
+
+label {
+    font-size: 12px;
+    letter-spacing: 1px;
+    margin-bottom: 6px;
+    color: #C1F7D5;
+}
+
+.hidden {
+    visibility: hidden;
+}
+
+input, select {
+    background: transparent;
+    border: none;
+    border-bottom: 2px solid #C1F7D5;
+    padding: 6px 0;
+    outline: none;
+    color: white;
+    font-size: 14px;
+}
+
+select {
+    color: white;
+    appearance: none;
+    cursor: pointer;
+}
+
+.donate-note {
+    font-size: 16px;
+    margin-top: 20px;
+    line-height: 22px;
+    font-weight: bold;
+}
+
+.donate-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 30px;
+}
+
+.go-back {
+    color: #C1F7D5;
+    text-decoration: underline;
+    font-size: 14px;
+}
+
+.pay-btn {
+    background: #C1F7D5;
+    padding: 12px 35px;
+    border: none;
+    border-radius: 25px;
+    font-size: 16px;
+    font-weight: bold;
+    color: #354463;
+    cursor: pointer;
+}
+.white {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); 
+  gap: -20px 10px; /* row gap, column gap */
+
+  padding: 60px 80px;
+  background: white;
+  font-family: Helvetica, sans-serif;
+  color: #354463;
+  align-items: flex-start;
+}
+
+
+
+.white h2 {
+  font-size: 26px;
+  line-height: 1.3;
+  font-weight: bold;
+  margin: 0;
+}
+
+.white-box {
+  width: 200px;
+  height: 100px;
+}
+
+.white-box h3 {
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 0.5px;
+  margin-bottom: 10px;
+  color: #354463;
+}
+
+.white-box ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.white-box ul li {
+  font-size: 14px;
+  line-height: 22px;
+  text-decoration: none;
+  color: #354463;
+}
+
+.white img {
+  width: 150px;
+  height: auto;
+  display: block;
+  top: 30px;
+  left: 0px;
+}
+}
